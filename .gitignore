@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ficheiros gerados durante a execução (chaves privadas e ficheiros cifrados/recuperados)
+chaves/
+ficheiros_protegidos/
+ficheiros_recuperados/
+
+# macOS
+.DS_Store

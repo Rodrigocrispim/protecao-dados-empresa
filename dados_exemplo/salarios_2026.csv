@@ -1,0 +1,6 @@
+id_funcionario,nome,departamento,salario_bruto_eur,iban
+101,Ana Silva,Recursos Humanos,2150.00,PT50000201231234567890154
+102,Bruno Costa,Engenharia,3200.00,PT50000201239876543210987
+103,Carla Mendes,Financeiro,2850.00,PT50000201231111222233334
+104,Diogo Ferreira,Direcao,4500.00,PT50000201235555666677778
+105,Eva Rodrigues,Comercial,2400.00,PT50000201239999888877776
